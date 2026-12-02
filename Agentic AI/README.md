@@ -1,26 +1,33 @@
-# Max/basic-ai-workflow
+# Rahul
+
+## Python => .venv (instead of uv)
 
 ```bash
-cd "/Users/llebioda/Desktop/Private/MyStudy/Agentic AI/Max/basic-ai-workflow"
+cd "project/path"
 source .venv/bin/activate
-python main.py --text "some text"   # run the workflow
-python -m pytest                    # run tests
 deactivate
 ```
 
-Dependencies (`openai`, `pytest`) are already installed. Reinstall after
-recreating the venv: `python -m pip install -e . pytest`.
+# Max
 
-# Rahul/deepeval-agent-demo
+## Python => uv (instead of venv)
 
 ```bash
-cd "/Users/llebioda/Desktop/Private/MyStudy/Agentic AI/Rahul/deepeval-agent-demo"
-source .venv/bin/activate
-python -m pip install -r requirements.txt
-python agent_instrumented.py        # run the agent
-python test_agent.py                # run the evaluation
-deactivate
+curl -LsSf https://astral.sh/uv/install.sh | sh # installation
+uv init # new python project (newer version)
+uv init --no-package # new python project (older version that creates main.py as Max uses it)
+uv sync # installs all libraries from pyproject.toml
+uv add requests # installs library
+uv add python-dotenv # installs library
 ```
 
-Needs `ANTHROPIC_API_KEY` and `OPENAI_API_KEY` set (see `.env.example`);
-`deepeval login` is optional for the Confident AI dashboard.
+## AI API
+
+https://platform.openai.com/home - create an account and get the API key from OpenAI (or GPT account can be used via Google)
+
+or
+
+```bash
+curl -fsSL https://ollama.com/install.sh | sh # install Ollama (that allows to run LLMs locally)
+ollama run gemma4 # install gemma4 and get access to its API (it spins local server)
+```
