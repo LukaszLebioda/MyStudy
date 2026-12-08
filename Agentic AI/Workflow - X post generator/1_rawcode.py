@@ -1,3 +1,5 @@
+# X post generator with raw code
+
 # WORKFLOW
 # it's not a versatile chat application (like chat GPT)
 # it's a simple workflow that allows to create a post on X
