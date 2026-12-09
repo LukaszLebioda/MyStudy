@@ -12,6 +12,3 @@ env/
 # Python bytecode / cache
 __pycache__/
 *.pyc
-
-# Udemy course files
-Max Code/

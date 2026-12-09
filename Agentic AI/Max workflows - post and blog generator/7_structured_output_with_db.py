@@ -1,5 +1,5 @@
-# output is here structured 
-# data must have certain shaped and we want to make sure the output is structured and follows a certain schema
+# output is structured in this example, we are using structured output to extract data from PDF invoices and store it in a SQLite database. The workflow is as follows: 
+# data must have certain shape and we want to make sure the output is structured and follows a certain schema
 # both OpenAI and Ollama support structured output (they both offer structured output as a special output mode)
 
 # this time we again accept user input, but with path to a file or folder that contains PDF invoices. The workflow will extract the text from the PDF invoices, and then use structured output to extract relevant data from the invoices (like vendor name, date, amount, tax, tax IDs etc.) and store it in a database.
